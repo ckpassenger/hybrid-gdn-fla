@@ -1,0 +1,5 @@
+numpy>=1.24
+torch>=2.2
+safetensors>=0.4
+tokenizers>=0.19
+pyarrow>=14.0
