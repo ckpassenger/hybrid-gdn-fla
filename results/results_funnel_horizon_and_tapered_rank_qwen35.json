@@ -1,0 +1,141 @@
+{
+  "elapsed_sec": 2672.07,
+  "part0_speed": {
+    "B2_L1024": {
+      "per_layer_ms": {
+        "cross_chunk_bt64": 44.23,
+        "chunk_parallel_bt64": 49.2,
+        "lookback_parallel_bt64": 56.41,
+        "cross_chunk_bt128": 58.53,
+        "chunk_parallel_bt128": 53.18,
+        "chunk_parallel_bt128_dk64": 36.36,
+        "chunk_parallel_bt128_dk32": 47.06,
+        "stateless_late": 19.38
+      },
+      "stack_24L_ms": {
+        "baseline_24L_bt64": 1061.51,
+        "baseline_24L_bt128": 1404.8,
+        "funnel_horizon_bt64": 972.0,
+        "funnel_horizon_lookback64": 1058.53,
+        "funnel_horizon_bt128": 1105.62,
+        "funnel_plus_tapered_dk_bt128": 967.99
+      },
+      "speedup_24L": {
+        "funnel_bt64_vs_base_bt64": 1.09,
+        "funnel_lb64_vs_base_bt64": 1.0,
+        "funnel_bt128_vs_base_bt128": 1.27,
+        "funnel_tapered_bt128_vs_base_bt128": 1.45
+      }
+    },
+    "B1_L4096": {
+      "per_layer_ms": {
+        "cross_chunk_bt64": 85.35,
+        "chunk_parallel_bt64": 87.27,
+        "lookback_parallel_bt64": 147.12,
+        "cross_chunk_bt128": 116.42,
+        "chunk_parallel_bt128": 107.83,
+        "chunk_parallel_bt128_dk64": 70.23,
+        "chunk_parallel_bt128_dk32": 58.67,
+        "stateless_late": 37.0
+      },
+      "stack_24L_ms": {
+        "baseline_24L_bt64": 2048.29,
+        "baseline_24L_bt128": 2794.14,
+        "funnel_horizon_bt64": 1781.39,
+        "funnel_horizon_lookback64": 2499.5,
+        "funnel_horizon_bt128": 2214.54,
+        "funnel_plus_tapered_dk_bt128": 1693.94
+      },
+      "speedup_24L": {
+        "funnel_bt64_vs_base_bt64": 1.15,
+        "funnel_lb64_vs_base_bt64": 0.82,
+        "funnel_bt128_vs_base_bt128": 1.26,
+        "funnel_tapered_bt128_vs_base_bt128": 1.65
+      }
+    },
+    "B1_L8192": {
+      "per_layer_ms": {
+        "cross_chunk_bt64": 175.86,
+        "chunk_parallel_bt64": 152.61,
+        "lookback_parallel_bt64": 285.18,
+        "cross_chunk_bt128": 198.94,
+        "chunk_parallel_bt128": 177.55,
+        "chunk_parallel_bt128_dk64": 136.84,
+        "chunk_parallel_bt128_dk32": 101.53,
+        "stateless_late": 69.82
+      },
+      "stack_24L_ms": {
+        "baseline_24L_bt64": 4220.7,
+        "baseline_24L_bt128": 4774.64,
+        "funnel_horizon_bt64": 3305.38,
+        "funnel_horizon_lookback64": 4896.28,
+        "funnel_horizon_bt128": 3743.19,
+        "funnel_plus_tapered_dk_bt128": 3042.81
+      },
+      "speedup_24L": {
+        "funnel_bt64_vs_base_bt64": 1.28,
+        "funnel_lb64_vs_base_bt64": 0.86,
+        "funnel_bt128_vs_base_bt128": 1.28,
+        "funnel_tapered_bt128_vs_base_bt128": 1.57
+      }
+    }
+  },
+  "part1_eval": {
+    "0_Baseline_Full_24L": {
+      "ARC_Challenge_5shot": 90.62,
+      "MMLU_5shot": 87.5,
+      "HotpotQA": 59.8,
+      "GSM8K_CoT": 89.29
+    },
+    "1_Uniform_ChunkLocal_BT64_All24L": {
+      "ARC_Challenge_5shot": 18.75,
+      "MMLU_5shot": 53.12,
+      "HotpotQA": 15.0,
+      "GSM8K_CoT": 17.86
+    },
+    "1b_Uniform_Lookback64_0CrossChunk": {
+      "ARC_Challenge_5shot": 90.62,
+      "MMLU_5shot": 87.5,
+      "HotpotQA": 56.46,
+      "GSM8K_CoT": 78.57
+    },
+    "2_AntiFunnel_Pos2_6L_BT64": {
+      "ARC_Challenge_5shot": 78.12,
+      "MMLU_5shot": 87.5,
+      "HotpotQA": 66.82
+    },
+    "3_Funnel_Pos0_6L_BT64": {
+      "ARC_Challenge_5shot": 62.5,
+      "MMLU_5shot": 56.25,
+      "HotpotQA": 42.83,
+      "GSM8K_CoT": 39.29
+    },
+    "4_Funnel_Pos0_6L_BT128": {
+      "ARC_Challenge_5shot": 71.88,
+      "MMLU_5shot": 78.12,
+      "HotpotQA": 46.52
+    },
+    "5_Funnel_Pos0_6L_Lookback64": {
+      "ARC_Challenge_5shot": 90.62,
+      "MMLU_5shot": 84.38,
+      "HotpotQA": 56.46,
+      "GSM8K_CoT": 78.57
+    },
+    "6a_Tapered_Rank_4_2_1": {
+      "ARC_Challenge_5shot": 90.62,
+      "MMLU_5shot": 87.5,
+      "HotpotQA": 60.49
+    },
+    "6b_AntiTapered_Rank_1_2_4": {
+      "ARC_Challenge_5shot": 93.75,
+      "MMLU_5shot": 87.5,
+      "HotpotQA": 57.16
+    },
+    "7_Combined_FunnelLB64_Pos0Rank8": {
+      "ARC_Challenge_5shot": 90.62,
+      "MMLU_5shot": 87.5,
+      "HotpotQA": 51.46,
+      "GSM8K_CoT": 82.14
+    }
+  }
+}

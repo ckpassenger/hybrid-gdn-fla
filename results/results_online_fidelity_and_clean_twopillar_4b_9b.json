@@ -1,0 +1,144 @@
+{
+  "scales": {
+    "4B": {
+      "weak_err_5k_pct": {
+        "SinkState_R18": 21.416,
+        "SEED_R16": 6.929,
+        "Naive_RowINT8": 9.689,
+        "Ours_Ruiz_FP16Scale_INT8": 0.715,
+        "STEPQuant_6bit": 7.251,
+        "STEPQuant_8bit": 1.107,
+        "Ours_Ruiz_6bit": 2.932
+      },
+      "online_w64_longctx_fidelity_18k_toks": {
+        "0_Dense_FP32_Oracle": {
+          "oracle_top1_agree_pct": 100.0,
+          "mean_kl_milli_nats": 0.0,
+          "ppl": 18.108,
+          "n_tokens": 18432,
+          "wall_sec": 4.76
+        },
+        "1_Online_RowINT8": {
+          "oracle_top1_agree_pct": 92.44,
+          "mean_kl_milli_nats": 193.079,
+          "ppl": 16.328,
+          "n_tokens": 18432,
+          "wall_sec": 45.49
+        },
+        "2_Online_SinkState_R18": {
+          "oracle_top1_agree_pct": 94.7,
+          "mean_kl_milli_nats": 119.056,
+          "ppl": 17.927,
+          "n_tokens": 18432,
+          "wall_sec": 260.95
+        },
+        "3_Online_SEED_R16": {
+          "oracle_top1_agree_pct": 91.62,
+          "mean_kl_milli_nats": 263.711,
+          "ppl": 17.84,
+          "n_tokens": 18432,
+          "wall_sec": 262.75
+        },
+        "4_Online_HybridGDN_FLA_Ruiz": {
+          "oracle_top1_agree_pct": 98.29,
+          "mean_kl_milli_nats": 8.182,
+          "ppl": 18.133,
+          "n_tokens": 18432,
+          "wall_sec": 56.79,
+          "avg_bits_per_elem": 8.252,
+          "state_mib": 12.38
+        },
+        "7_Online_HybridGDN_FLA_Ruiz_6bit": {
+          "oracle_top1_agree_pct": 97.94,
+          "mean_kl_milli_nats": 16.566,
+          "ppl": 18.168,
+          "n_tokens": 18432,
+          "wall_sec": 59.25,
+          "avg_bits_per_elem": 6.2184,
+          "state_mib": 9.33
+        }
+      },
+      "prescaled_arm4_online_scores": {
+        "MATH_500_Hard_L3_5": 60.71,
+        "GSM8K_32": 84.38,
+        "MMLU_Pro_10Choice": 68.75,
+        "MuSiQue_20Para_3K": 47.83,
+        "HumanEval_PassAt1": 50.0
+      },
+      "frob_kept_pct": {
+        "Ours_Ruiz_8bit": 99.998,
+        "Ours_Event_Ruiz_6bit": 99.915
+      }
+    },
+    "9B": {
+      "weak_err_5k_pct": {
+        "SinkState_R18": 28.662,
+        "SEED_R16": 8.552,
+        "Naive_RowINT8": 10.511,
+        "Ours_Ruiz_FP16Scale_INT8": 0.843,
+        "STEPQuant_6bit": 9.139,
+        "STEPQuant_8bit": 1.291,
+        "Ours_Ruiz_6bit": 3.458
+      },
+      "online_w64_longctx_fidelity_18k_toks": {
+        "0_Dense_FP32_Oracle": {
+          "oracle_top1_agree_pct": 100.0,
+          "mean_kl_milli_nats": 0.0,
+          "ppl": 12.05,
+          "n_tokens": 18432,
+          "wall_sec": 6.74
+        },
+        "1_Online_RowINT8": {
+          "oracle_top1_agree_pct": 92.44,
+          "mean_kl_milli_nats": 140.355,
+          "ppl": 12.05,
+          "n_tokens": 18432,
+          "wall_sec": 75.46
+        },
+        "2_Online_SinkState_R18": {
+          "oracle_top1_agree_pct": 95.25,
+          "mean_kl_milli_nats": 88.782,
+          "ppl": 12.244,
+          "n_tokens": 18432,
+          "wall_sec": 297.7
+        },
+        "3_Online_SEED_R16": {
+          "oracle_top1_agree_pct": 92.89,
+          "mean_kl_milli_nats": 174.954,
+          "ppl": 12.344,
+          "n_tokens": 18432,
+          "wall_sec": 300.09
+        },
+        "4_Online_HybridGDN_FLA_Ruiz": {
+          "oracle_top1_agree_pct": 98.35,
+          "mean_kl_milli_nats": 5.438,
+          "ppl": 12.085,
+          "n_tokens": 18432,
+          "wall_sec": 87.19,
+          "avg_bits_per_elem": 8.252,
+          "state_mib": 12.38
+        },
+        "7_Online_HybridGDN_FLA_Ruiz_6bit": {
+          "oracle_top1_agree_pct": 98.24,
+          "mean_kl_milli_nats": 8.854,
+          "ppl": 12.107,
+          "n_tokens": 18432,
+          "wall_sec": 90.92,
+          "avg_bits_per_elem": 6.2276,
+          "state_mib": 9.34
+        }
+      },
+      "prescaled_arm4_online_scores": {
+        "MATH_500_Hard_L3_5": 53.57,
+        "GSM8K_32": 90.62,
+        "MMLU_Pro_10Choice": 62.5,
+        "MuSiQue_20Para_3K": 43.12,
+        "HumanEval_PassAt1": 53.12
+      },
+      "frob_kept_pct": {
+        "Ours_Ruiz_8bit": 99.998,
+        "Ours_Event_Ruiz_6bit": 99.908
+      }
+    }
+  }
+}
